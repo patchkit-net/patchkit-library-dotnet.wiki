@@ -1,2 +1,2 @@
-# GET /1/asset_bundles
+## GET /1/asset_bundles
 
