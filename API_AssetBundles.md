@@ -1,6 +1,11 @@
 ## GET /1/asset_bundles
 
+Lists all asset bundles created by current user.
+
 ### Params
 * api_key
 
-Lists all asset bundles created by current user.
+### Returns
+* asset_bundles : []
+  * name : string
+  * secret : string
